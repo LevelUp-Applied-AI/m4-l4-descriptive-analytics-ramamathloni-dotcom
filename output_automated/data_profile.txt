@@ -1,0 +1,35 @@
+=== DATA PROFILE SUMMARY ===
+Shape: 2000 rows, 10 columns
+
+--- Column Types ---
+student_id             object
+department             object
+semester               object
+course_load             int64
+study_hours_weekly    float64
+gpa                   float64
+attendance_pct        float64
+has_internship         object
+commute_minutes       float64
+scholarship            object
+dtype: object
+
+--- Missing Values ---
+student_id              0
+department              0
+semester                0
+course_load             0
+study_hours_weekly      0
+gpa                     0
+attendance_pct          0
+has_internship          0
+commute_minutes       181
+scholarship           389
+dtype: int64
+
+--- Outlier Summary (IQR Method) ---
+ - course_load: Found 0 potential outliers
+ - study_hours_weekly: Found 3 potential outliers
+ - gpa: Found 10 potential outliers
+ - attendance_pct: Found 10 potential outliers
+ - commute_minutes: Found 7 potential outliers

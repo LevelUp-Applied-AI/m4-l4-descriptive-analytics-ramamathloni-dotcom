@@ -1,0 +1,17 @@
+=== DATA PROFILE SUMMARY ===
+Shape: 5 rows, 3 columns
+
+--- Column Types ---
+numeric    float64
+text        object
+bool          bool
+dtype: object
+
+--- Missing Values ---
+numeric    1
+text       0
+bool       0
+dtype: int64
+
+--- Outlier Summary (IQR Method) ---
+ - numeric: Found 1 potential outliers
